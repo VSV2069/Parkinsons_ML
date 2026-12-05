@@ -1,0 +1,3 @@
+# Conclusions
+
+The study examines 195 voice recordings from 32 people, comparing group-aware classification, selection of acoustic variables and tuned models. Four-fold training-subject CV selected SVM (balanced accuracy 0.8823), but the held-out seven-person recording test achieved balanced accuracy 0.3387; the participant-level value was 0.3000. Neither held-out healthy participant was recognized. The model is **not** clinically reliable. The defensible result is the methodological insight that subject separation and class-specific metrics materially change the apparent performance. Better evaluation requires new participants and an untouched external cohort.

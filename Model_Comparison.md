@@ -1,0 +1,5 @@
+# Model Comparison
+
+Reference models (Dummy, Logistic Regression, SVM, Random Forest) are compared **only** by group-aware cross-validation of the training participants (`results/train_only_group_cv.csv`). Feature selection and hyperparameters are tuned within training-only folds for three candidates (`results/training_only_tuning_summary.csv`), with **balanced accuracy** as the predeclared criterion. The winning tuned estimator is fitted to training participants and tested on the held-out participant group once in the final notebook flow, alongside the predeclared Dummy baseline (`results/independent_holdout.csv`). The final test is not used for selecting among candidate tuned models.
+
+Older multi-model record-vs-subject holdout experiments were removed to avoid making multiple retrospective comparisons using the final test group. The test cohort was viewed in earlier iterations, so the scores cannot be claimed as pristine external validation. The selected model's weak recognition of controls is a substantive limitation.

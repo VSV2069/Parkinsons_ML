@@ -1,0 +1,4 @@
+Model,CV_balanced_accuracy,Parameters
+SVM,0.8823252688172043,"{'model__C': 1.0, 'model__gamma': 'scale', 'select__k': 8}"
+Logistic Regression,0.8638440860215053,"{'model__C': 1.0, 'select__k': 8}"
+Random Forest,0.8188575268817204,"{'model__max_depth': None, 'model__min_samples_leaf': 3, 'model__n_estimators': 150, 'select__k': 15}"

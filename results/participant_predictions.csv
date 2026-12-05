@@ -1,0 +1,8 @@
+participant_id,true_status,recording_count,mean_positive_vote,predicted_status
+S13,0,6,1.0,1
+S16,1,6,1.0,1
+S22,1,6,1.0,1
+S25,1,6,0.0,0
+S35,1,7,1.0,1
+S44,1,6,0.3333333333333333,0
+S49,0,6,1.0,1

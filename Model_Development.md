@@ -1,0 +1,3 @@
+# Model Development
+
+A majority-class `DummyClassifier` is the minimum baseline. Linear Logistic Regression, RBF Support Vector Machine and Random Forest are reference candidates. Their initial settings are compared by training-only group CV. Then pipeline-embedded `SelectKBest` and `GridSearchCV` select feature count and hyperparameters across LR, SVM and RF. LR tunes C; SVM tunes C and gamma; RF tunes max_depth and min_samples_leaf. Scaling is fitted inside LR/SVM pipelines. The best CV configuration is refitted on all training subjects, and **only then** independently tested on reserved subjects. Refer to notebook §§7–10 and `results/training_only_tuning_summary.csv`.
