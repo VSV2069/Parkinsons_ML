@@ -31,13 +31,13 @@ These methods should be evaluated using group-aware validation. Their effectiven
 
 ### 16.5 Explore Hyperparameter Optimization and Additional Models
 
-Future work could compare optimized configurations of Logistic Regression, SVM, and Random Forest with other appropriate classification algorithms.
+Seven algorithms are now compared. Future work should select among them with nested participant-level CV (which favoured Gaussian Naive Bayes here) and tune the decision threshold inside that nested loop.
 
 Hyperparameter tuning should use participant-level cross-validation to avoid information leakage. The objective should be defined in advance, such as maximizing balanced accuracy or improving healthy-control recall without an unacceptable reduction in performance on the Parkinson's class.
 
 ### 16.6 Assess Feature Importance Stability
 
-The current Logistic Regression coefficient analysis was based on a model fitted to the full dataset. Future work should investigate whether the same features remain important across different participant-level training folds.
+The coefficient analysis is based on the training people, and permutation importance is now measured out-of-fold. Future work should investigate whether the same features remain important across different participant-level training folds.
 
 Possible approaches include examining coefficient stability and using permutation importance on held-out participants. Such analyses could help distinguish consistently useful features from those whose apparent importance depends on a particular sample.
 

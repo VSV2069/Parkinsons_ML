@@ -1,8 +1,8 @@
-participant_id,true_status,recording_count,mean_positive_vote,predicted_status
-S13,0,6,1.0,1
-S16,1,6,1.0,1
-S22,1,6,1.0,1
-S25,1,6,0.0,0
-S35,1,7,1.0,1
-S44,1,6,0.3333333333333333,0
-S49,0,6,1.0,1
+participant_id,true_status,recordings,share_predicted_PD,mean_score,predicted_status,correct
+S13,0,6,0.8333333333333334,0.7284062837464002,1,False
+S16,1,6,1.0,0.9971951733728982,1,True
+S22,1,6,1.0,0.7819009952794405,1,True
+S25,1,6,0.0,0.09633228364811859,0,False
+S35,1,7,1.0,0.9999370239715041,1,True
+S44,1,6,0.3333333333333333,0.42123431318222465,0,False
+S49,0,6,0.6666666666666666,0.664761591562216,1,False

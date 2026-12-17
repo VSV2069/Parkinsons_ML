@@ -1,2 +1,2 @@
-Participants,Accuracy,Balanced accuracy,Healthy recall / specificity,Parkinson recall / sensitivity,F1 (Parkinson)
-7,0.42857142857142855,0.3,0.0,0.6,0.6
+Model,Accuracy,Balanced accuracy,ROC-AUC,Precision,Recall / sensitivity,Specificity,F1,Macro-F1
+Logistic Regression,0.42857142857142855,0.3,0.6,0.6,0.6,0.0,0.6,0.3

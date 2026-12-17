@@ -10,7 +10,7 @@ The specific objectives are:
 
 3. **Explore the data:** Analyze the distributions and relationships of voice measurements and investigate differences between the Parkinson's and healthy control groups.
 
-4. **Develop classification models:** Train and evaluate Logistic Regression, Support Vector Machine (SVM), and Random Forest models, using a Dummy Classifier as a baseline.
+4. **Develop classification models:** Train, tune and compare Logistic Regression, Decision Tree, Random Forest, k-Nearest Neighbors, SVM, Gaussian Naive Bayes and Gradient Boosting, using a Dummy Classifier as a baseline.
 
 5. **Avoid identity leakage:** Use participant-disjoint train/test separation and group-aware training cross-validation; explain why record-random splitting would be misleading.
 
