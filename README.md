@@ -1,17 +1,20 @@
 # Parkinson’s Voice Classification | Final Submission
 
-**Primary deliverables:** `Coding_process.ipynb` (fully ordered executable analysis), `Final_Research_Report.md` (written report), `Requirements_Checklist.md`, `Oral_Defense_Guide.md`, and the accompanying research chapter documents.
+**Primary deliverables:** `Coding_process.ipynb` (fully executed analysis), `Final_Research_Report.md` (written report), `Requirements_Checklist.md`, `Oral_Defense_Guide.md`, and the supporting chapter documents.
 
 ## Run locally
-
-Keep the `parkinsons/` folder beside the notebook. Install the dependencies from `requirements.txt` and run Jupyter **Kernel → Restart & Run All**. The first cell selects `%matplotlib inline` so charts appear below code cells. The recorded outputs can be inspected without rerunning.
+Keep the `parkinsons/` folder beside the notebook. Install `requirements.txt` and run **Kernel → Restart & Run All**. The full run takes about 2–3 minutes; the nested cross-validation in §14 is the slowest step. The saved outputs can be inspected without rerunning.
 
 ## Design
-
-The UCI voice dataset has 195 recordings from 32 people. Identifiers never enter classifiers. A participant-disjoint split provides a fixed final test. Training-participant-only group cross-validation is used for baseline comparison, feature selection (`SelectKBest`), and hyperparameter tuning (`GridSearchCV`). Independent holdout results and one-vote-per-person results are reported separately.
+- The UCI voice dataset has 195 recordings from 32 people. Identifiers never enter the models.
+- A participant-disjoint split reserves 7 people for the final test.
+- Seven algorithms plus a Dummy baseline are compared, then tuned (feature count + regularisation) with participant-grouped CV on the training people only.
+- The best model is chosen by five criteria (balanced accuracy, ROC-AUC, macro-F1, stability, overfit gap), all measured with **nested CV inside the training people**, so selection luck cannot pick the winner. Selected: **Logistic Regression**.
+- The selected model is tested once on the held-out people, at recording and participant level, with ROC-AUC.
+- Nested participant-level CV over all 32 people, with bootstrap confidence intervals, checks generalisation.
+- Interpretation uses out-of-fold permutation importance, Logistic Regression coefficients, error analysis and a practical-meaning discussion.
 
 ## Important limits
+This small, imbalanced cohort is **not a clinical diagnostic evaluation**. The fixed holdout was examined in earlier iterations. Performance on new people is limited (participant balanced accuracy 0.54–0.75), mainly because only 8 people are healthy and several sound like patients.
 
-This small cohort, heavily imbalanced by participant, is **not a clinical diagnostic evaluation**. The fixed holdout was examined in earlier project iterations and is *not* a truly untouched external cohort. The project demonstrates a leakage-conscious approach but cannot guarantee generalization. Oral defense must be completed separately.
-
-**Execution audit:** 53 total notebook cells, 38 executable cells, seven displayed PNG charts, and zero execution errors in the verified run.
+**Execution audit:** 72 notebook cells (45 code, 27 Markdown), 13 inline charts, zero execution errors in the verified run.

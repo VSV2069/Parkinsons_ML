@@ -23,7 +23,7 @@ The final feature matrix contained 22 numerical voice features, while the target
 
 The numerical features have different measurement scales. For example, fundamental frequency is measured in Hertz, whereas jitter and shimmer features use other numerical scales.
 
-Standardization was therefore used for Logistic Regression and Support Vector Machine (SVM). Random Forest was trained without feature scaling because tree-based models generally do not require standardized inputs.
+Standardization was therefore used for the scale-sensitive models: Logistic Regression, SVM, k-Nearest Neighbors and Gaussian Naive Bayes. Decision Tree, Random Forest and Gradient Boosting were trained without scaling, because tree-based models split on thresholds and do not require standardized inputs.
 
 To prevent data leakage, the scaler was fitted only on the training data within a machine learning pipeline. The same fitted transformation was then applied to the corresponding validation or test data.
 

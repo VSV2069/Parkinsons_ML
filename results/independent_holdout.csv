@@ -1,3 +1,0 @@
-Model,Split,Accuracy,Balanced accuracy,Precision,Recall,F1-score
-Dummy,Independent subject holdout,0.7209302325581395,0.5,0.7209302325581395,1.0,0.8378378378378378
-SVM,Independent subject holdout,0.4883720930232558,0.3387096774193548,0.6363636363636364,0.6774193548387096,0.65625

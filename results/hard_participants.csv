@@ -1,0 +1,9 @@
+pid,true status,models wrong (of 7),in final test set
+S25,Parkinson's,7,True
+S43,healthy,7,False
+S50,healthy,7,False
+S08,Parkinson's,6,False
+S49,healthy,6,True
+S13,healthy,6,True
+S07,healthy,5,False
+S32,Parkinson's,5,False
