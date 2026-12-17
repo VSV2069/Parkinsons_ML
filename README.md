@@ -43,7 +43,7 @@ The UCI Parkinsons dataset has **195 voice recordings from only 32 people**, and
 ## 🧭 Pipeline
 
 ```mermaid
-flowchart LR
+flowchart TD
     A[("🎙️ UCI Parkinsons<br/>195 recordings · 32 people")] --> B["🧹 Data understanding<br/>& quality checks"]
     B --> C["📊 EDA<br/>distributions · boxplots<br/>correlations · pairplot"]
     C --> D{"✂️ Participant-disjoint split"}
