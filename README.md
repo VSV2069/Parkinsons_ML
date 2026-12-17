@@ -158,14 +158,17 @@ On ordinary (plain) CV, **SVM** looks best (0.882). But the same CV scores were 
 
 The winner is chosen by **five criteria**, all on nested scores — balanced accuracy, ROC-AUC, macro-F1, stability across folds and overfit gap:
 
-```mermaid
-%%{init: {"theme":"base"}}%%
-xychart-beta
-    title "Mean rank across 5 criteria (lower is better)"
-    x-axis ["LogReg", "Naive Bayes", "Grad. Boost", "Rand. Forest", "k-NN", "SVM", "Dec. Tree"]
-    y-axis "Mean rank" 0 --> 7
-    bar [2.4, 3.2, 3.6, 4.0, 4.2, 4.8, 5.8]
-```
+| Model | Balanced acc. | ROC-AUC | Macro-F1 | Stability | Overfit gap | **Mean rank** |
+|---|:---:|:---:|:---:|:---:|:---:|:---:|
+| 🥇 **Logistic Regression** | 1 | 4 | 1 | 5 | 1 | **2.4** |
+| 🥈 Gaussian Naive Bayes | 2 | 1 | 3 | 7 | 3 | 3.2 |
+| 🥉 Gradient Boosting | 3 | 3 | 4 | 2 | 6 | 3.6 |
+| Random Forest | 5 | 2 | 5 | 1 | 7 | 4.0 |
+| k-Nearest Neighbors | 4 | 5 | 2 | 6 | 4 | 4.2 |
+| SVM (RBF) | 6 | 6 | 6 | 4 | 2 | 4.8 |
+| Decision Tree | 7 | 7 | 7 | 3 | 5 | 5.8 |
+
+<sub>Rank 1 = best on that criterion. All criteria measured with nested CV inside the training people.</sub>
 
 > ✅ **Selected: Logistic Regression** — best nested balanced accuracy (0.825), smallest overfit gap, recognises 5 of 6 healthy training people, and is the simplest model to explain.
 
